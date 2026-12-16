@@ -2,3 +2,4 @@ Capítulo 1: Introducción a Git
 Capítulo 2: Flujo de trabajo básico
 Capítulo 3: Repositorios remotos
 Estoy aprendiendo a utilizar Git y GitHub para trabajar en equipo.
+Me gustaría aprender a desarrollar aplicaciones utilizando inteligencia artificial.
